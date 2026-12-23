@@ -1,0 +1,11 @@
+# YOLO dataset configuration template.
+# Update the path and class names before training or validation.
+path: .
+train: images/train
+val: images/val
+
+# Add one entry per object class, for example:
+# names:
+#   0: person
+#   1: bottle
+names: []
